@@ -12,5 +12,10 @@
     "build": "react-scripts build",
     "test": "react-scripts test --env=jsdom",
     "eject": "react-scripts eject"
+  },
+  "overrides": {
+    "sockjs-client": {
+      "eventsource": "1.1.1"
+    }
   }
 }
